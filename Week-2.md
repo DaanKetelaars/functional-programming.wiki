@@ -70,3 +70,13 @@ Concentration mode aan, full focus op de code. Vandaag ben ik hier en daar wat v
 
 ### Reflectie:
 Ik ben uiteindelijk erg blij met mijn code, het wordt met de dag beter en ik begin steeds meer te leren. Ik vind het ook erg interessant en leuk, voor sommige is het misschien nog niet visueel genoeg, maar ik vind het persoonlijk heel leuk om zo met de data te spelen. Zoals ik al aangaf zijn er alsnog dingen die ik zou willen verbeteren, dit soort foutjes is toch nog dat ik wat beter moet inlezen wat wat nou precies doet. Dus dit is wel iets om goed op te letten voor de volgende week. Ook merk ik dat ik nog wel is vergeet om mijn code te commiten. Dit moet ook vaker.
+
+
+# Vrijdag 05-11-2021 😬
+
+### Mood:
+![focus](https://media.giphy.com/media/lvzdeWk12qjmM/giphy.gif)
+
+Tijd voor de beoordelingsgesprekken
+
+### Feedback:
