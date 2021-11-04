@@ -1,0 +1,1 @@
+Alles over de eerste week van functional programming
