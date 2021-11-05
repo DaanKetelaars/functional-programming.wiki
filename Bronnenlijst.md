@@ -1,4 +1,4 @@
-* Hier zijn alle bronnen te vinden waar ik of theorie vandaan heb of eventueel code die ik later aangepast heb voor mijn eigen project.
+Hier zijn alle bronnen te vinden waar ik of theorie vandaan heb of eventueel code die ik later aangepast heb voor mijn eigen project.
 
 * https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d
 * https://stackoverflow.com/questions/4647817/javascript-object-rename-key
