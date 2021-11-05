@@ -48,6 +48,9 @@ Hier zijn alle bronnen te vinden waar ik of theorie vandaan heb of eventueel cod
 * https://www.last.fm/api/show/geo.getTopArtists
 * https://stackoverflow.com/questions/49616639/how-can-i-export-all-functions-from-a-file-in-js
 * https://stackoverflow.com/questions/9461621/format-a-number-as-2-5k-if-a-thousand-or-more-otherwise-900
-* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString
 * https://stackoverflow.com/questions/55019621/using-async-await-and-then-together
 * https://stackoverflow.com/questions/11742067/is-there-a-way-to-add-try-catch-to-every-function-in-javascript
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray?retiredLocale=nl
+* https://stackoverflow.com/questions/979256/sorting-an-array-of-objects-by-property-values
+* https://gomakethings.com/converting-strings-to-numbers-with-vanilla-javascript/
