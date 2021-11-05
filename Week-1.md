@@ -1,6 +1,4 @@
 Alles over de eerste week van functional programming
-* [leuke easteregg om mee te beginnen](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-
 
 # Maandag 25-10-2021 😎
 
