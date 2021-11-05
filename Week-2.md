@@ -65,7 +65,46 @@ Het was een rustig dagje, goed gebruik gemaakt van de ping pong tafel... qua cod
 ![focus](https://media.giphy.com/media/3o72F0vaiY5cXl5bTW/giphy.gif)
 
 ### Samenvatting dag:
-Concentration mode aan, full focus op de code. Vandaag ben ik hier en daar wat vast gelopen met mijn code, ik ben weer verder gegaan met die decimalen. Dit schiet niet echt op, totdat ik naar Robert ben gegaan en hij met een handige oplossing kwam. Namelijk toLocaleString(). Nu kan ik eindelijk verder en zo de data sorteren en dan klaar hebben voor morgen, voor de beoordelingsgesprekken. Hier onder nog mijn laatste stuk code, toch blij met het resultaat. Toch zou ik nog willen kijken naar de .then in mijn async await function. Dit is namelijk dubbelop, ik heb wel al wat gevonden qua try and catch. Alleen wilden ik eerst mijn code afkrijgen voor de beoordelingen. Daarna kan ik altijd nog de try en catch proberen. 
+Concentration mode aan, full focus op de code. Vandaag ben ik hier en daar wat vast gelopen met mijn code, ik ben weer verder gegaan met die decimalen. Dit schiet niet echt op, totdat ik naar Robert ben gegaan en hij met een handige oplossing kwam. Namelijk toLocaleString(). Nu kan ik eindelijk verder en zo de data sorteren en dan klaar hebben voor morgen, voor de beoordelingsgesprekken. Hier onder nog mijn laatste stuk code, toch blij met het resultaat. 
+
+```javascript
+// imports
+const axios = require("axios").default;
+require("dotenv").config();
+
+// async await function om de data op te roepen en te filteren
+async function getApi() {
+    await axios(process.env.API_KEY)
+        .then(function (res) {
+            let getData = res.data.topartists.artist;
+            let showArtists = getData.map((data) => data);
+            showArtists.map(artist => {
+                const listeners = artist.listeners;
+                cleanData(listeners)
+            });
+        });
+}
+
+// Values omzetten naar numbers en dan LocaleString om decimalen toe te voegen. Direct daarna zet ik hem weer terug naar numbers
+function cleanData(listeners) {
+    let StrToNum = parseFloat(listeners).toLocaleString('de-DE');
+    let cleanNum = parseFloat(StrToNum);
+    console.log(cleanNum);
+    sortData(cleanNum);
+}
+
+
+// Uiteindelijk hier niet aan toe gekomen.
+function sortData(cleanNum) {
+    // sorteren met .sort()
+}
+
+
+
+getApi();
+```
+
+Toch zou ik nog willen kijken naar de .then in mijn async await function. Dit is namelijk dubbelop, ik heb wel al wat gevonden qua try and catch. Alleen wilden ik eerst mijn code afkrijgen voor de beoordelingen. Daarna kan ik altijd nog de try en catch proberen. 
 
 
 ### Reflectie:
